@@ -3,10 +3,13 @@
 
 # Exercise 1
 LinkedList = []
+for x in range(6):
+    if x < 5:
+        LinkedList.append([-1, x + 1])
+    else:
+        LinkedList.append([-1, -1])
 FirstNode = -1
 FirstEmpty = 0
-# Write code here to fill LinkedList with 6 nodes (see README)
-
 
 def IsEmpty():
     return FirstNode == -1

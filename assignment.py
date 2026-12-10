@@ -9,13 +9,11 @@ FirstEmpty = 0
 
 
 def IsEmpty():
-    # Write your code here
-    pass
+    return FirstNode == -1
 
 
 def IsFull():
-    # Write your code here
-    pass
+    return FirstEmpty == -1
 
 
 # Exercise 2

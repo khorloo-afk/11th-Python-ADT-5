@@ -78,5 +78,5 @@ def InsertEnd(Data):
         while LinkedList[CurrentPointer][1] != -1:
             CurrentPointer = LinkedList[CurrentPointer][1]
         LinkedList[CurrentPointer][1] = NewNode
-    return Tru
+    return True
 
